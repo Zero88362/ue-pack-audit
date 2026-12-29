@@ -1,0 +1,38 @@
+{
+  "name": "ue-pack-audit",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI that audits an Unreal Engine asset pack's readiness: descriptor, Content layout, docs, previews, naming, file sizes, and generated folders.",
+  "type": "module",
+  "bin": {
+    "ue-pack-audit": "src/cli.js"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "audit": "node ./src/cli.js ."
+  },
+  "keywords": [
+    "unreal-engine",
+    "ue5",
+    "asset-pack",
+    "fab",
+    "marketplace",
+    "audit",
+    "cli",
+    "gamedev"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zero88362/ue-pack-audit.git"
+  },
+  "homepage": "https://github.com/Zero88362/ue-pack-audit#readme",
+  "bugs": {
+    "url": "https://github.com/Zero88362/ue-pack-audit/issues"
+  }
+}

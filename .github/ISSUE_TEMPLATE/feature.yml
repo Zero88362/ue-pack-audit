@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest a new check or output option
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What pack problem should this catch?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed check / behavior
+    validations:
+      required: true

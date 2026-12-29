@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "Good Pack",
+  "Description": "A well-prepared example asset pack.",
+  "Category": "Environment",
+  "CanContainContent": true
+}
